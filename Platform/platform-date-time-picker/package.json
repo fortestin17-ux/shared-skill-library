@@ -1,0 +1,29 @@
+{
+  "name": "@skills/platform-date-time-picker",
+  "version": "1.0.0",
+  "description": "Locale-following 24h date-time picker — portable skill.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "exports": {
+    ".": "./scripts/index.js"
+  },
+  "files": [
+    "scripts",
+    "reference",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node --check scripts/index.js"
+  },
+  "keywords": [
+    "skill",
+    "dashboard",
+    "platform",
+    "platform-date-time-picker"
+  ]
+}

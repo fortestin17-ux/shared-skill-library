@@ -1,0 +1,31 @@
+{
+  "name": "@skills/auth-admin-transfer",
+  "version": "1.0.0",
+  "description": "Bootstrap admin (owner@example.com) + transfer of the super-admin seat from System Settings — portable skill.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "exports": {
+    ".": "./scripts/index.js"
+  },
+  "files": [
+    "scripts",
+    "reference",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node --check scripts/index.js"
+  },
+  "keywords": [
+    "skill",
+    "dashboard",
+    "auth",
+    "auth-admin-transfer",
+    "rbac",
+    "handover"
+  ]
+}

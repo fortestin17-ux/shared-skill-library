@@ -1,0 +1,29 @@
+{
+  "name": "@skills/data-records-store",
+  "version": "1.0.0",
+  "description": "JSONB record store: paging, rev, soft delete — portable skill.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "exports": {
+    ".": "./scripts/index.js"
+  },
+  "files": [
+    "scripts",
+    "reference",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node --check scripts/index.js"
+  },
+  "keywords": [
+    "skill",
+    "dashboard",
+    "data",
+    "data-records-store"
+  ]
+}
